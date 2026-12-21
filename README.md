@@ -20,6 +20,9 @@ Available for **Android** (`GearLink-x.y.z.apk`) and **Linux**
   workout range and power max, from light climbing gears to a sprint
   top end
 - Sim / ERG / grade and resistance control pass-through to the trainer
+- Workout Mode — fetch today's scheduled workouts from Intervals.icu,
+  ride them on the trainer in ERG mode, and upload the finished ride
+  back to Intervals.icu
 - Supports multiple simultaneous app connections and multiple sensors
 
 ## Install
@@ -169,8 +172,34 @@ demands:
 The track fades blue → red up to the power max and turns black past
 it — watts in the black zone are unreachable. **Reset** restores the
 defaults (100–400 W / 2200 W). **Rider weight** feeds trainers that
-use it. **Debug** enables diagnostics — Download saves the log to
-`Download/GearLink-log.txt`.
+use it. **Intervals.icu** holds your athlete ID and API key for
+Workout Mode. **Debug** enables diagnostics — Download saves the log
+to `Download/GearLink-log.txt`.
+
+### Workout Mode
+
+GearLink can run your day's scheduled workouts straight from
+**Intervals.icu** — no separate app needed.
+
+1. **Settings → Intervals.icu** — enter your athlete ID and API key
+   (Intervals.icu → Settings → API). Indoor FTP is picked up
+   automatically from your sport settings.
+2. The **Workout** tab lists today's scheduled workouts with
+   duration, segment count and full description. Tap one for a
+   scrub-able graph of every interval — drag across the bars to see
+   the exact target watts at each point.
+3. **Ride workout** opens a full-screen session: live
+   power/cadence/HR/speed, the interval graph with a moving cursor,
+   segment countdown, pause/resume, skip and ±1 W bias trim. The
+   trainer is driven in ERG mode and auto-pauses when you stop
+   pedalling.
+4. Finish or stop the ride, fill in name/description/RPE/feel and
+   save — the ride uploads to Intervals.icu as a TCX activity with
+   one lap per interval, plus your RPE, feel and `icu_intervals`
+   data so the intervals render on the activity page.
+
+Note: the recording only captures samples while you are actually
+pedalling (power and cadence above zero).
 
 ### Tested on
 
