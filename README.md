@@ -59,9 +59,9 @@ at `http://127.0.0.1:36900/status`.
 
 | | | |
 |---|---|---|
-| ![Home](images/1.jpg) | ![Home riding](images/2.jpg) | ![Devices](images/3.jpg) |
-| ![Devices connected](images/4.jpg) | ![Calibration](images/5.jpg) | ![Settings](images/6.jpg) |
-| ![Help](images/7.jpg) | ![Help — pairing](images/8.jpg) | ![Help — calibrate](images/9.jpg) |
+| ![Home](images/1.jpg?v=1.2.7) | ![Home riding](images/2.jpg?v=1.2.7) | ![Devices](images/3.jpg?v=1.2.7) |
+| ![Devices connected](images/4.jpg?v=1.2.7) | ![Calibration](images/5.jpg?v=1.2.7) | ![Settings](images/6.jpg?v=1.2.7) |
+| ![Help](images/7.jpg?v=1.2.7) | ![Help — pairing](images/8.jpg?v=1.2.7) | ![Help — calibrate](images/9.jpg?v=1.2.7) |
 
 ## How GearLink works
 
